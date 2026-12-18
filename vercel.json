@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "curl -sSL https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js -o chart.umd.min.js && python3 build_standalone.py && cp market_data.json dist/",
+  "outputDirectory": "dist"
+}
